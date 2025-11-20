@@ -3,3 +3,28 @@ GET http://localhost:5500/alumno
 
 ###
 GET http://localhost:5500/alumno/2
+
+###
+PUT http://localhost:5500/alumno/18525254 
+content-type: application/json
+
+{
+    "nombre": "Manuel",
+    "apellido": "Martinez",
+    "telefono":"2994555221"
+}
+
+
+###
+POST http://localhost:5500/alumno
+content-type: application/json
+
+{
+    "dni":"255466",
+    "nombre": "Manuel Nuevo",
+    "apellido": "Martinez",
+    "telefono":"2994555221"
+}
+
+###
+DELETE http://localhost:5500/alumno/18525254

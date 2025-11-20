@@ -15,6 +15,21 @@ export const  elimininarUNO = async function(dni) {
     return resultadoDeConsulta
 }
 
-const mensaje = await elimininarUNO("123456789")
-console.log( mensaje)
+export const actualizar = async function(dni, nombre, apellido,telefono) {
+    const [resultadoConsulta] = await conexion.query(
+        "UPDATE alumno SET nombre=? ,  apellido = ? ,  telefono = ? WHERE  dni = ?", [nombre,apellido,telefono, dni ]
+    )
+    return  resultadoConsulta
+}
+
+export const eliminarUNO = async function(dni) {
+    const [resultadoConsulta] = await conexion.query(
+        "DELETE  FROM alumno  WHERE dni =?", [dni ]
+    )
+    return  resultadoConsulta
+}
+
+export const  insertar= () => {
+
+}
 
